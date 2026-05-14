@@ -1,0 +1,10 @@
+node_modules/
+__pycache__/
+*.pyc
+bankops.db
+backend/data/transactions.csv
+backend/reports/
+dist/
+.env
+backend/serviceAccountKey.json
+*.json.key

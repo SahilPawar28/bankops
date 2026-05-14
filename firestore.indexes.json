@@ -1,0 +1,20 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "flagged_transactions",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "detection_method", "order": "ASCENDING" },
+        { "fieldPath": "score", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "transactions",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "amount", "order": "DESCENDING" }
+      ]
+    }
+  ],
+  "fieldOverrides": []
+}
